@@ -10,5 +10,7 @@ namespace Balatro_project_C_
         DIAMONDS,
         CLUBS,
         SPADES
+            ,
+        TEST
     }
 }

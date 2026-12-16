@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Deanm\\source\\repos\\Balatro project C#\\Balatro project C#\\Balatro project C#.csproj": {}
+    "C:\\Users\\Deanm\\Documents\\Balatro_project_C-\\Balatro project C#\\Balatro project C#.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Deanm\\source\\repos\\Balatro project C#\\Balatro project C#\\Balatro project C#.csproj": {
+    "C:\\Users\\Deanm\\Documents\\Balatro_project_C-\\Balatro project C#\\Balatro project C#.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Deanm\\source\\repos\\Balatro project C#\\Balatro project C#\\Balatro project C#.csproj",
+        "projectUniqueName": "C:\\Users\\Deanm\\Documents\\Balatro_project_C-\\Balatro project C#\\Balatro project C#.csproj",
         "projectName": "Balatro project C#",
-        "projectPath": "C:\\Users\\Deanm\\source\\repos\\Balatro project C#\\Balatro project C#\\Balatro project C#.csproj",
+        "projectPath": "C:\\Users\\Deanm\\Documents\\Balatro_project_C-\\Balatro project C#\\Balatro project C#.csproj",
         "packagesPath": "C:\\Users\\Deanm\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Deanm\\source\\repos\\Balatro project C#\\Balatro project C#\\obj\\",
+        "outputPath": "C:\\Users\\Deanm\\Documents\\Balatro_project_C-\\Balatro project C#\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Deanm\\AppData\\Roaming\\NuGet\\NuGet.Config",

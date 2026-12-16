@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Balatro project C#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+62d5767e56c8e63e2779a78efae669d3c5a3a7b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e7b8addc4c07502d56262dd806dafa09296d228")]
 [assembly: System.Reflection.AssemblyProductAttribute("Balatro project C#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Balatro project C#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
