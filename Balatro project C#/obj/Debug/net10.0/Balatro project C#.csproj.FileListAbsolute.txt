@@ -1,0 +1,17 @@
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.AssemblyInfoInputs.cache
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.AssemblyInfo.cs
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.csproj.CoreCompileInputs.cache
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\bin\Debug\net10.0\Balatro project C#.exe
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\bin\Debug\net10.0\Balatro project C#.deps.json
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\bin\Debug\net10.0\Balatro project C#.runtimeconfig.json
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\bin\Debug\net10.0\Balatro project C#.runtimeconfig.dev.json
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\bin\Debug\net10.0\Balatro project C#.dll
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\bin\Debug\net10.0\Balatro project C#.pdb
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.dll
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\refint\Balatro project C#.dll
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.pdb
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.genruntimeconfig.cache
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\ref\Balatro project C#.dll
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro .C864FBEF.Up2Date
+C:\Users\Deanm\source\repos\Balatro project C#\Balatro project C#\obj\Debug\net10.0\Balatro project C#.sourcelink.json
